@@ -1,0 +1,276 @@
+{
+  "always_masks": [
+    "robot_arm_with_gripper",
+    "robot_arm_without_gripper",
+    "gripper"
+  ],
+  "tasks": {
+    "CoffeeSetupMug": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "mug object"
+      },
+      "target_container": {
+        "path": "SUP",
+        "mode": "coffee_receptacle_region",
+        "fixture_attr": "coffee_machine",
+        "region_key": "bottom",
+        "definition": "coffee machine receptacle placement region around receptacle_place_site"
+      }
+    },
+    "CoffeeServeMug": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "mug object"
+      },
+      "target_container": {
+        "path": "SUP",
+        "mode": "counter_support_surface",
+        "fixture_attr": "counter",
+        "definition": "counter top support surface"
+      }
+    },
+    "CoffeePressButton": {
+      "target_part": {
+        "path": "PART",
+        "mode": "button_geom",
+        "fixture_attr": "coffee_machine",
+        "geom_suffix": "start_button",
+        "definition": "coffee machine start button"
+      }
+    },
+    "OpenSingleDoor": {
+      "target_part": {
+        "path": "PART",
+        "mode": "moving_front_panel_geoms",
+        "fixture_attr": "door_fxtr",
+        "definition": "single door movable front panel plus handle"
+      }
+    },
+    "OpenDoubleDoor": {
+      "target_part": {
+        "path": "PART",
+        "mode": "moving_front_panel_geoms",
+        "fixture_attr": "door_fxtr",
+        "definition": "double door movable front panels plus handles"
+      }
+    },
+    "CloseSingleDoor": {
+      "target_part": {
+        "path": "PART",
+        "mode": "moving_front_panel_geoms",
+        "fixture_attr": "door_fxtr",
+        "definition": "single door movable front panel plus handle"
+      }
+    },
+    "CloseDoubleDoor": {
+      "target_part": {
+        "path": "PART",
+        "mode": "moving_front_panel_geoms",
+        "fixture_attr": "door_fxtr",
+        "definition": "double door movable front panels plus handles"
+      }
+    },
+    "OpenDrawer": {
+      "target_part": {
+        "path": "PART",
+        "mode": "moving_front_panel_geoms",
+        "fixture_attr": "drawer",
+        "definition": "drawer front panel plus handle"
+      }
+    },
+    "CloseDrawer": {
+      "target_part": {
+        "path": "PART",
+        "mode": "moving_front_panel_geoms",
+        "fixture_attr": "drawer",
+        "definition": "drawer front panel plus handle"
+      }
+    },
+    "TurnOnMicrowave": {
+      "target_part": {
+        "path": "PART",
+        "mode": "button_geom",
+        "fixture_attr": "microwave",
+        "geom_suffix": "start_button",
+        "definition": "microwave start button"
+      }
+    },
+    "TurnOffMicrowave": {
+      "target_part": {
+        "path": "PART",
+        "mode": "button_geom",
+        "fixture_attr": "microwave",
+        "geom_suffix": "stop_button",
+        "definition": "microwave stop button"
+      }
+    },
+    "TurnOnSinkFaucet": {
+      "target_part": {
+        "path": "PART",
+        "mode": "fixture_geom_contains",
+        "fixture_attr": "sink",
+        "contains": [
+          "handle"
+        ],
+        "definition": "sink handle"
+      }
+    },
+    "TurnOffSinkFaucet": {
+      "target_part": {
+        "path": "PART",
+        "mode": "fixture_geom_contains",
+        "fixture_attr": "sink",
+        "contains": [
+          "handle"
+        ],
+        "definition": "sink handle"
+      }
+    },
+    "TurnSinkSpout": {
+      "target_part": {
+        "path": "PART",
+        "mode": "fixture_geom_contains",
+        "fixture_attr": "sink",
+        "contains": [
+          "spout"
+        ],
+        "definition": "sink spout"
+      }
+    },
+    "TurnOnStove": {
+      "target_part": {
+        "path": "PART",
+        "mode": "selected_stove_knob",
+        "fixture_attr": "stove",
+        "selected_attr": "knob",
+        "definition": "episode-selected stove knob"
+      }
+    },
+    "TurnOffStove": {
+      "target_part": {
+        "path": "PART",
+        "mode": "selected_stove_knob",
+        "fixture_attr": "stove",
+        "selected_attr": "knob",
+        "definition": "episode-selected stove knob"
+      }
+    },
+    "PnPCounterToCab": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "INT",
+        "mode": "fixture_interior_volume",
+        "fixture_attr": "cab",
+        "definition": "cabinet interior volume"
+      }
+    },
+    "PnPCabToCounter": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "SUP",
+        "mode": "counter_support_surface",
+        "fixture_attr": "counter",
+        "definition": "counter top support surface"
+      }
+    },
+    "PnPCounterToSink": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "INT",
+        "mode": "fixture_interior_volume",
+        "fixture_attr": "sink",
+        "definition": "sink basin interior volume"
+      }
+    },
+    "PnPSinkToCounter": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "container",
+        "definition": "explicit container object on counter"
+      }
+    },
+    "PnPCounterToMicrowave": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "container",
+        "definition": "explicit container object inside microwave"
+      }
+    },
+    "PnPMicrowaveToCounter": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "container",
+        "definition": "explicit container object on counter"
+      }
+    },
+    "PnPCounterToStove": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "container",
+        "definition": "explicit pan object on stove"
+      }
+    },
+    "PnPStoveToCounter": {
+      "target_object": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "obj",
+        "definition": "task object"
+      },
+      "target_container": {
+        "path": "OBJ",
+        "mode": "object_instance",
+        "object_name": "container",
+        "definition": "explicit plate or bowl object on counter"
+      }
+    }
+  }
+}

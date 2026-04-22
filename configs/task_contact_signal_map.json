@@ -1,0 +1,60 @@
+{
+  "source_task_list": "/raid/home/than/zhiyuan/dataset/robocasa_task_names_w2t.txt",
+  "description": "Recommended RoboCasa contact-style signal per task. Use env._check_grasp(...) for grasp-and-carry tasks, and check_contact(...) for press/pull/push/turn style manipulation tasks.",
+  "task_to_recommended_signal": {
+    "CoffeeSetupMug": "_check_grasp",
+    "CoffeeServeMug": "_check_grasp",
+    "CoffeePressButton": "check_contact",
+    "OpenSingleDoor": "check_contact",
+    "OpenDoubleDoor": "check_contact",
+    "CloseSingleDoor": "check_contact",
+    "CloseDoubleDoor": "check_contact",
+    "OpenDrawer": "check_contact",
+    "CloseDrawer": "check_contact",
+    "TurnOnMicrowave": "check_contact",
+    "TurnOffMicrowave": "check_contact",
+    "TurnOffStove": "check_contact",
+    "PnPCounterToCab": "_check_grasp",
+    "PnPCabToCounter": "_check_grasp",
+    "PnPCounterToSink": "_check_grasp",
+    "PnPSinkToCounter": "_check_grasp",
+    "PnPCounterToMicrowave": "_check_grasp",
+    "PnPMicrowaveToCounter": "_check_grasp",
+    "PnPCounterToStove": "_check_grasp",
+    "PnPStoveToCounter": "_check_grasp",
+    "TurnOnSinkFaucet": "check_contact",
+    "TurnOffSinkFaucet": "check_contact",
+    "TurnSinkSpout": "check_contact",
+    "TurnOnStove": "check_contact"
+  },
+  "groups": {
+    "_check_grasp": [
+      "CoffeeSetupMug",
+      "CoffeeServeMug",
+      "PnPCounterToCab",
+      "PnPCabToCounter",
+      "PnPCounterToSink",
+      "PnPSinkToCounter",
+      "PnPCounterToMicrowave",
+      "PnPMicrowaveToCounter",
+      "PnPCounterToStove",
+      "PnPStoveToCounter"
+    ],
+    "check_contact": [
+      "CoffeePressButton",
+      "OpenSingleDoor",
+      "OpenDoubleDoor",
+      "CloseSingleDoor",
+      "CloseDoubleDoor",
+      "OpenDrawer",
+      "CloseDrawer",
+      "TurnOnMicrowave",
+      "TurnOffMicrowave",
+      "TurnOffStove",
+      "TurnOnSinkFaucet",
+      "TurnOffSinkFaucet",
+      "TurnSinkSpout",
+      "TurnOnStove"
+    ]
+  }
+}
